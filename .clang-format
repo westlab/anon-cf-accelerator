@@ -1,0 +1,12 @@
+BasedOnStyle: LLVM
+IndentWidth: 4
+ColumnLimit: 120
+SortIncludes: Never
+AllowShortFunctionsOnASingleLine: None
+AlignTrailingComments: false
+AlignOperands: DontAlign
+AlignAfterOpenBracket: DontAlign
+AlignEscapedNewlines: DontAlign
+PointerAlignment: Left
+MaxEmptyLinesToKeep: 2
+InsertBraces: true
